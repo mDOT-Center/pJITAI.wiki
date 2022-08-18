@@ -1,1 +1,1 @@
-Welcome to the rl_interface wiki!
+Welcome to the pJITAI wiki!
